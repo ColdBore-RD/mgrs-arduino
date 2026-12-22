@@ -52,8 +52,14 @@ Reports from other boards are welcome: run `Validation` and open an issue with t
 
 ## Installation
 
-Download the repository as a ZIP, then in the Arduino IDE choose
-**Sketch > Include Library > Add .ZIP Library**.
+In the Arduino IDE, open **Library Manager**, search for `MGRS` and install the one by Cold Bore
+Research & Development. Or with arduino-cli:
+
+```bash
+arduino-cli lib install MGRS
+```
+
+The `GPSToMGRS` example also needs `TinyGPSPlus`.
 
 ## API
 
