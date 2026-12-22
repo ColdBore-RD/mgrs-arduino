@@ -1,0 +1,8 @@
+# Datatypes
+MGRSCoordinate	KEYWORD1
+UTMCoordinate	KEYWORD1
+
+# Functions
+latLonToMGRS	KEYWORD2
+latLonToUTM	KEYWORD2
+utmZoneForLatLon	KEYWORD2

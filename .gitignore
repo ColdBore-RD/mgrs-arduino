@@ -1,0 +1,20 @@
+# secrets
+secrets.h
+.env
+.env.*
+!.env.example
+# build output
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.exe
+host_test
+# editors, os junk
+.claude/
+.vscode/
+.theia/
+Thumbs.db
+desktop.ini
+.DS_Store
