@@ -11,3 +11,7 @@
 - `Validation` passed 10 of 10 on a physical XIAO ESP32-S3, 2026-12-22 (two runs).
 - In Library Manager since 2026-12-22 (arduino/library-registry#9961). New version tags are picked up automatically.
 - gps-mgrs-toolkit uses this library since 2026-12-22 and no longer has its own copy.
+
+## Open threads
+- https://docs.arduino.cc/libraries/mgrs/ gave a 404 on 2026-12-22; check that it appears.
+- `arduino-lint` is not installed on the laptop (1.2.0 was linted in a VM, `submit` mode). The `update` mode in `CLAUDE.md` has not been run yet: lint before the next tag.
