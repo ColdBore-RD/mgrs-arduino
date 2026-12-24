@@ -122,7 +122,9 @@ check the range, so pass only values that `latLonToUTM()` would accept.
   1.2.0, 15.5 million points gave no wrong grid references, and raw UTM values agreed within 1.1 mm.
 
 This library started in [gps-mgrs-toolkit](https://github.com/ColdBore-RD/gps-mgrs-toolkit), which
-has complete GPS sketches for the XIAO ESP32-C3 and ESP32-S3.
+has complete GPS sketches for the XIAO ESP32-C3 and ESP32-S3. The first test campaign on the library, 30 million
+points against three reference implementations, is written up in
+[a differential test of an embedded MGRS library](https://coldborerd.com/articles/mgrs-differential-test/).
 
 ## License
 
